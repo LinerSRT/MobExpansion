@@ -642,6 +642,91 @@ public class LanguageProvider implements DataProvider {
         addExtra("white_void_speed", "White void: speed", "Белая пустота: скорость",
                 "Attack animation speed: 1 = normal, 2 = twice as fast. Hit timings follow the animation.",
                 "Скорость анимации атаки: 1 — обычная, 2 — вдвое быстрее. Тайминги ударов следуют за анимацией.");
+        // способности: "<id>_damage" и "<id>_speed" (названия видны в конфигураторе и в карточке моба EMI)
+        addAbility("claws", "Claw swipe", "Удар когтями");
+        addAbility("tail", "Tail sweep", "Удар хвостом");
+        addAbility("pollen_breath", "Pollen breath", "Пыльцевое дыхание");
+        addAbility("grasp", "Grasp", "Хватка");
+        addAbility("bite", "Bite", "Укус");
+        addAbility("fly_up", "Lift-off", "Взлёт с добычей");
+        addAbility("constrict_jump", "Pounce", "Прыжок на добычу");
+        addAbility("constrict", "Constrict", "Удушение");
+        addAbility("constrict_failed", "Missed pounce", "Промах прыжка");
+        addAbility("horn", "Horn strike", "Удар рогом");
+        addAbility("backfoot", "Hind kick", "Удар копытами");
+        addAbility("awaken", "Awakening", "Пробуждение");
+        addAbility("punch", "Punch", "Удар кулаком");
+        addAbility("shock", "Shockwave", "Ударная волна");
+        addAbility("shield", "Meadow shield", "Щит Луга");
+        addAbility("throw_stone", "Boulder throw", "Бросок глыбы");
+        addAbility("block", "Guard stance", "Защитная стойка");
+        addAbility("slash_right", "Right slash", "Удар справа");
+        addAbility("slash_left", "Left slash", "Удар слева");
+        addAbility("slash_huge", "Sweeping slash", "Круговой взмах");
+        addAbility("luminous_area", "Luminous area", "Сияющая область");
+        addAbility("radiant_shot", "Radiant shot", "Сияющий снаряд");
+        addAbility("buff_armor", "Ally ward", "Защита союзников");
+        addAbility("rose_pull", "Rose pull", "Притяжение розами");
+        addAbility("summon", "Summon", "Призыв");
+        addAbility("jump_back", "Leap back", "Отскок");
+        addAbility("savage", "Savage roar", "Свирепый рёв");
+        addAbility("scarlet_wave", "Scarlet wave", "Алая волна");
+        addAbility("rip", "Maul", "Терзание");
+        addAbility("bite1", "Lunging bite", "Укус с рывком");
+        addAbility("bite2", "Quick bite", "Быстрый укус");
+        addAbility("detonate", "Detonation", "Детонация");
+        addAbility("ram", "Ram", "Таран");
+        addAbility("flipper_wave", "Flipper wave", "Волна от ласт");
+        addAbility("right_attack", "Right blade", "Удар правым клинком");
+        addAbility("left_attack", "Left blade", "Удар левым клинком");
+        addAbility("charge_attack", "Charging strike", "Рывок с ударом");
+        addAbility("active", "Awakening", "Пробуждение");
+        addAbility("combo2", "Tail and swing", "Хвост и взмах");
+        addAbility("combo3", "Lunge combo", "Серия выпадов");
+        addAbility("claw", "Claw uppercut", "Удар когтями снизу");
+        addAbility("pierce", "Piercing lunge", "Выпад");
+        addAbility("spin", "Spin", "Вращение");
+        addAbility("combo_1", "Triple combo", "Тройная серия");
+        addAbility("combo_2", "Short combo", "Короткая серия");
+        addAbility("magic", "Lightning marks", "Молнии по меткам");
+        addAbility("execution", "Execution", "Казнь");
+        addAbility("brutal_combo", "Brutal combo", "Жестокая серия");
+        addAbility("rising_combo", "Rising combo", "Восходящая серия");
+        addAbility("dash_front", "Forward dash", "Рывок вперёд");
+        addAbility("berserker_leap", "Berserker leap", "Прыжок берсерка");
+        addAbility("relentless_whirlwind", "Relentless whirlwind", "Неумолимый вихрь");
+        addAbility("bloodbound_barrier", "Bloodbound barrier", "Кровавый барьер");
+        addAbility("vicious_strike", "Vicious strike", "Свирепый удар");
+        addAbility("strike_of_fury", "Strike of fury", "Удар ярости");
+        addAbility("atk_rswipe", "Right swipe", "Взмах правой");
+        addAbility("atk_lswipe", "Left swipe", "Взмах левой");
+        addAbility("skl_rstomp", "Right stomp", "Топот правой");
+        addAbility("skl_lstomp", "Left stomp", "Топот левой");
+        addAbility("skl_poisonbreath", "Poison breath", "Ядовитое дыхание");
+        addAbility("atk", "Strike", "Удар");
+        addAbility("hammer_slam", "Hammer slam", "Удар молотом");
+        addAbility("shield_bash", "Shield bash", "Удар щитом");
+        addAbility("whirlwind", "Whirlwind", "Вихрь");
+        addAbility("blade_storm", "Blade storm", "Буря клинков");
+        addAbility("chains", "Chains", "Цепи");
+        addAbility("power", "Power", "Сила");
+        addAbility("rage", "Rage", "Ярость");
+        addAbility("parry", "Parry", "Парирование");
+        addAbility("quake", "Quake", "Сотрясение");
+        addAbility("triple_strike", "Triple strike", "Тройной удар");
+        addAbility("orbs", "Orbs", "Сферы");
+        addAbility("sky_sword", "Sky sword", "Небесный меч");
+        addAbility("grab", "Grab", "Захват");
+        addAbility("weapon", "Floating weapons", "Парящее оружие");
+        addAbility("simplecombo", "Slash", "Взмах");
+        addAbility("simplecombo2", "Lunging slash", "Взмах с выпадом");
+        addAbility("comboflyattack", "Aerial combo", "Воздушная серия");
+        addAbility("fastcombo", "Dash combo", "Серия с рывком");
+        addAbility("basicattack", "Basic slash", "Обычный удар");
+        addAbility("chargeattack", "Charged strike", "Заряженный удар");
+        addAbility("fogcombo", "Fog combo", "Туманная серия");
+        addAbility("spikesattack", "Spikes", "Шипы");
+        addAbility("summonaxe", "Summon axes", "Призыв секир");
         addExtra("attackReach", "Attack reach", "Дальность атаки",
                 "Maximum distance for a successful melee hit.",
                 "Максимальная дистанция, на которой засчитывается удар ближнего боя.");
@@ -1192,6 +1277,16 @@ public class LanguageProvider implements DataProvider {
     private void addExtra(String key, String en, String ru, String enTooltip, String ruTooltip) {
         add("gui.mobexpansion.mob_drop_config.extra." + key, en, ru);
         add("gui.mobexpansion.mob_drop_config.extra." + key + ".tooltip", enTooltip, ruTooltip);
+    }
+
+    /** Параметры способности «{@code <id>_damage}» и «{@code <id>_speed}» со стандартными подсказками. */
+    private void addAbility(String ability, String en, String ru) {
+        addExtra(ability + "_damage", en + ": damage", ru + ": урон",
+                "Damage multiplier of this attack: base attack damage × value. For multi-hit attacks it sets the strongest hit, the rest scale proportionally.",
+                "Коэффициент урона атаки: базовый урон моба × значение. Для серий ударов задаёт сильнейший удар, остальные меняются пропорционально.");
+        addExtra(ability + "_speed", en + ": speed", ru + ": скорость",
+                "Attack animation speed: 1 = normal, 2 = twice as fast. Hit timings follow the animation.",
+                "Скорость анимации атаки: 1 — обычная, 2 — вдвое быстрее. Тайминги ударов следуют за анимацией.");
     }
 
     public void addDimension(ResourceKey<Level> dimension, String... translations) {

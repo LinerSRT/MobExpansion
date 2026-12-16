@@ -6,6 +6,7 @@ import dev.emi.emi.api.stack.EmiIngredient;
 import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.api.widget.WidgetHolder;
 import net.mcskill.mobexpansion.Core;
+import net.mcskill.mobexpansion.attributes.EntityExtraParametersCatalog;
 import net.mcskill.mobexpansion.client.ClientClearance;
 import net.mcskill.mobexpansion.info.MobInfo;
 import net.minecraft.ChatFormatting;
@@ -424,11 +425,20 @@ public class MobInfoEmiRecipe implements EmiRecipe {
         final List<Component> lines = new ArrayList<>();
         lines.add(Component.translatable("gui.mobexpansion.emi.damage.melee", formatPlain(info.attackDamage())));
         for (Map.Entry<String, Float> ability : info.abilityDamage().entrySet()) {
-            lines.add(Component.translatable("gui.mobexpansion.mob_drop_config.extra." + ability.getKey())
+            // Нет перевода (новая способность) — показываем id способности, а не сырой ключ.
+            lines.add(Component.translatableWithFallback("gui.mobexpansion.mob_drop_config.extra." + ability.getKey(), abilityFallbackName(ability.getKey()))
                     .append(": " + formatPlain(ability.getValue()))
                     .withStyle(ChatFormatting.GRAY));
         }
         return lines;
+    }
+
+    /** «hammer_slam_damage» → «Hammer slam». */
+    private static String abilityFallbackName(String key) {
+        String id = key.endsWith(EntityExtraParametersCatalog.DAMAGE_SUFFIX)
+                ? key.substring(0, key.length() - EntityExtraParametersCatalog.DAMAGE_SUFFIX.length()) : key;
+        id = id.replace('_', ' ').trim();
+        return id.isEmpty() ? key : Character.toUpperCase(id.charAt(0)) + id.substring(1);
     }
 
     // ---------------------------------------------------------------- форматирование
