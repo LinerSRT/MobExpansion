@@ -92,9 +92,8 @@ public class SewerBoltProjectileEntity extends ThrowableProjectile {
     }
 
     private void knockAway(LivingEntity target) {
-        final Vec3 knockDirection = target.position().subtract(position()).normalize();
-        target.push(knockDirection.x * KNOCKBACK_STRENGTH, 0.35D, knockDirection.z * KNOCKBACK_STRENGTH);
-        target.hurtMarked = true;
+        // Через общий push: учитывает сопротивление отбрасыванию (модуль «Антиотдача» MCTech и т. п.)
+        net.mcskill.mobexpansion.entity.ability.AbilityMobEntity.push(target, position(), KNOCKBACK_STRENGTH, 0.35D);
     }
 
     @Override

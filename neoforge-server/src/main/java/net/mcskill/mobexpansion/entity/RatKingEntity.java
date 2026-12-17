@@ -225,9 +225,8 @@ public class RatKingEntity extends SewerMobEntity {
         );
         for (LivingEntity nearbyTarget : nearbyTargets) {
             nearbyTarget.hurt(damageSources().mobAttack(this), swoopDamage);
-            final Vec3 knockDirection = nearbyTarget.position().subtract(position()).normalize();
-            nearbyTarget.push(knockDirection.x * 0.9D, 0.45D, knockDirection.z * 0.9D);
-            nearbyTarget.hurtMarked = true;
+            // Через общий push: учитывает сопротивление отбрасыванию (модуль «Антиотдача» MCTech и т. п.)
+            net.mcskill.mobexpansion.entity.ability.AbilityMobEntity.push(nearbyTarget, position(), 0.9D, 0.45D);
         }
     }
 
